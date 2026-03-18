@@ -1,0 +1,61 @@
+body {
+    background-color: rgb(181, 26, 52);
+  width: 300px;        
+  margin: 100px auto;  
+  text-align: center;
+  padding: 40px;
+  border-radius: 10px;
+
+
+}
+h1{
+    color: rgb(130, 3, 82);
+    font-size: 60px;
+    font-weight: 900;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+   
+}
+
+#container {
+    
+    border: 7px solid palevioletred;
+   padding-right: 30%;
+   padding-left: 30%;
+   padding-bottom: 5%;
+   display: inline-block;
+   margin-left: 0px;
+  
+   
+}
+
+#butn{
+    padding: 5%;
+ border-color: blueviolet;
+ color: brown;
+ font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+#testoinput {
+    padding: 5%;
+    border-color: blueviolet;
+    color: brown;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin-left: 0;
+}
+
+.classejs {
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    font-family: italic;
+    background-color: rgb(234, 116, 216);
+}
+
+.classul {
+    text-decoration: line-through;
+    color: rgb(43, 3, 49)
+}
+
+.deleteb {
+    color: red
+    
+}
